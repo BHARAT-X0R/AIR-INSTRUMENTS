@@ -1,6 +1,5 @@
 # Air Instrument - A CV-based virtual instrument player
-# Developed by Gemini
-#
+# bharat gonapa
 # This script uses computer vision to track the user's hands and allows them
 # to play virtual instruments in the air.
 #
